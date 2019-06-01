@@ -1,3 +1,3 @@
 # Cleo
 
-Development configuration
+[Development configuration](https://github.com/valeuli/cleo/wiki/Configuration)
