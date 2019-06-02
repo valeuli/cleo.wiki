@@ -1,5 +1,3 @@
-# Data dictionary
-
 This contains the description of the tables of Cleo's database.
 
 **Person**
