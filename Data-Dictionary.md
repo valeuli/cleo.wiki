@@ -47,7 +47,7 @@ This contains the description of the tables of Cleo's database.
 | id | Primary Key | Integer | > 0 | Yes | Yes |
 | date | Date of the delivery | Datetime | N/A | No | Yes |
 | observations | Any additional information | Text | N/A | No | No |
-| provider_id | Foreign key of the provider who did the delivery
+| provider_id | Foreign key of the provider who did the delivery | Integer | > 0 | No | Yes |
 
 **Receipt Item**
 
@@ -56,7 +56,7 @@ This contains the description of the tables of Cleo's database.
 | id | Primary Key | Integer | > 0 | Yes | Yes |
 | supply_type | Type of delivered supply | Choice | { tapas, envases } | No | Yes |
 | quantity | Quantity of delivered supply | Decimal | > 0.0 | No | Yes |
-| receipt_id | Foreign key of the receipt which this item is associated |
+| receipt_id | Foreign key of the receipt which this item is associated | Integer | > 0 | No | Yes |
 
 **Address**
 
