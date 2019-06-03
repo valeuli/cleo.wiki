@@ -25,7 +25,7 @@ This contains the description of the tables of Cleo's database.
 | Field name | Description | Data type | Acceptable values | Unique | Required |
 | -----------|-------------|-----------|-------------------|--------|----------|
 | id | Primary Key | Integer | > 0 | Yes | Yes |
-| email | Email address of the provider | String (30) | N/A | | Yes | Yes |
+| email | Email address of the provider | String (30) | N/A | Yes | Yes |
 | person_id | Foreign key of the person who is the provider | Integer | > 0 | Yes | Yes |
 
 **Bank Account**
