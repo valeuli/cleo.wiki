@@ -47,6 +47,15 @@ This contains the description of the tables of Cleo's database.
 | id | Primary Key | Integer | > 0 | Yes | Yes |
 | name | Name of the supply | String (50) | N/A | Yes | Yes |
 
+**Supply Type Prices**
+
+| Field name | Description | Data type | Acceptable values | Unique | Required |
+| -----------|-------------|-----------|-------------------|--------|----------|
+| id | Primary Key | Integer | > 0 | Yes | Yes |
+| amount | Amount of money to pay for the supply type | Decimal | > 0.0 | No | Yes |
+| quantity | Maximum quantity to pay the given amount | Decimal | > 0.0 | No | Yes |
+| supply_type_id | Foreign key of the supply type | Integer | > 0 | No | Yes |
+
 **Receipt**
 
 | Field name | Description | Data type | Acceptable values | Unique | Required |
