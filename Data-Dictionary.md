@@ -41,6 +41,7 @@ This contains the description of the tables of Cleo's database.
 | provider_id | Foreign key of the provider associated to the bank account | Integer | > 0 | Yes | Yes |
 
 **Supply Type**
+
 | Field name | Description | Data type | Acceptable values | Unique | Required |
 | -----------|-------------|-----------|-------------------|--------|----------|
 | id | Primary Key | Integer | > 0 | Yes | Yes |
