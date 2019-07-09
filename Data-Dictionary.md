@@ -40,6 +40,12 @@ This contains the description of the tables of Cleo's database.
 | document_code | Identifier code of the identity document of the bank account owner | String (15) | N/A | No | Yes |
 | provider_id | Foreign key of the provider associated to the bank account | Integer | > 0 | Yes | Yes |
 
+**Supply Type**
+| Field name | Description | Data type | Acceptable values | Unique | Required |
+| -----------|-------------|-----------|-------------------|--------|----------|
+| id | Primary Key | Integer | > 0 | Yes | Yes |
+| name | Name of the supply | String (50) | N/A | Yes | Yes |
+
 **Receipt**
 
 | Field name | Description | Data type | Acceptable values | Unique | Required |
@@ -54,8 +60,8 @@ This contains the description of the tables of Cleo's database.
 | Field name | Description | Data type | Acceptable values | Unique | Required |
 | -----------|-------------|-----------|-------------------|--------|----------|
 | id | Primary Key | Integer | > 0 | Yes | Yes |
-| supply_type | Type of delivered supply | Choice | { tapas, envases } | No | Yes |
 | quantity | Quantity of delivered supply | Decimal | > 0.0 | No | Yes |
+| supply_type_id | Foreign key of the supply type | Integer | > 0 | No | Yes |
 | receipt_id | Foreign key of the receipt which this item is associated | Integer | > 0 | No | Yes |
 
 **Address**
